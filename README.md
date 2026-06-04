@@ -1,5 +1,9 @@
 # AI-Driven PII Redaction Pipeline for Social Media
 
+
+https://github.com/user-attachments/assets/4fb7db9a-1ddc-43c2-baeb-cbb706ad9023
+
+
 An end-to-end web application that secures user uploads by automatically detecting and masking Personal Identifiable Information (PII) before redistribution. 
 
 Designed with strict privacy constraints, this architecture processes all media entirely in volatile RAM, guaranteeing zero persistent disk writes.
