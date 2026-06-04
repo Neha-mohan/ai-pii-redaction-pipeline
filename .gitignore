@@ -1,0 +1,11 @@
+# Security
+.env
+
+# Virtual Environments & Python Cache
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Heavy ML Weights (Store these on Drive/Kaggle instead)
+models/best.pt
