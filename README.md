@@ -23,6 +23,13 @@ Designed with strict privacy constraints, this architecture processes all media 
 * **OCR & Filtering:** EasyOCR, Python Regex (`re`)
 * **Authentication:** `smtplib`, Flask-Session
 
+## Team Project and My Contribution
+
+Final year project built with Sooraj MP, Sreedevi KV, Nivedya S Dev.
+I worked on the redaction part in Python
+
+Original repository: https://github.com/sooraj-droid/ai-pii-redaction-pipeline
+
 ## ⚙️ Local Setup for Development
 
 1. Clone the repository:
