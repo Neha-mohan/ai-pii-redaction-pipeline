@@ -25,10 +25,12 @@ Designed with strict privacy constraints, this architecture processes all media 
 
 ## Team Project and My Contribution
 
-Final year project built with Sooraj MP, Sreedevi KV, Nivedya S Dev.
-I worked on the redaction part in Python
+Final year project built with Sooraj M P, Sreedevi K V, Nivedya S Dev.
+
+I worked on the redaction part in Python. It takes each region detected by the YOLOv11 + SAHI model and applies an OpenCV Gaussian blur to it. A second pass uses EasyOCR and regex to find and blur Aadhaar and PAN numbers that the model misses.
 
 Original repository: https://github.com/sooraj-droid/ai-pii-redaction-pipeline
+
 
 ## ⚙️ Local Setup for Development
 
@@ -36,3 +38,18 @@ Original repository: https://github.com/sooraj-droid/ai-pii-redaction-pipeline
    ```bash
    git clone [https://github.com/sooraj-droid/ai-pii-redaction-pipeline.git](https://github.com/sooraj-droid/ai-pii-redaction-pipeline.git)
    cd ai-pii-redaction-pipeline
+2. Install the dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Place the trained YOLOv11 weights at `models/best.pt` (not included in this repository).
+
+4. Create a `.env` file in the project folder for sending the OTP emails:
+   ```
+   SENDER_EMAIL=your_email@gmail.com
+   EMAIL_APP_PASSWORD=your_gmail_app_password
+   ```
+5. Run the app and open http://localhost:5000:
+   ```bash
+   python app.py
+   ```
